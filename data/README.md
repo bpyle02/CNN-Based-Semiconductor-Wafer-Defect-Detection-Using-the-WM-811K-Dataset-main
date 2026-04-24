@@ -1,0 +1,2 @@
+# /data Folder
+Download the dataset [here](https://www.kaggle.com/datasets/brandonpyle/wm-811k-wafer-map) and place it in this folder. The dataset has been updated to work with modern versions of python, but the underlying data has not been changed.
